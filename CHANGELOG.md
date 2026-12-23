@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Signal K connection now recovers after the server closes it, for example on a
+  server restart ([SignalK/SensESP#1095](https://github.com/SignalK/SensESP/issues/1095)).
+  SensESP is pinned to upstream commit `49fdb8a` until a release includes the fix.
+
 ### Changed
 
 - Manual: troubleshooting now describes the delay in rejoining WiFi after a
